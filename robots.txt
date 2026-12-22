@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roots-of-jamalpur.pages.dev/sitemap.xml

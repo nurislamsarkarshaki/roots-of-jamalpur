@@ -1,0 +1,24 @@
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+  X-Headers-Check: dec20-f12-diagnostic
+
+/img/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/hero.webp
+  Cache-Control: public, max-age=31536000, immutable
+
+/og-image.jpg
+  Cache-Control: public, max-age=86400
+
+/app-bn.js
+  Cache-Control: public, max-age=86400
+
+/app-en.js
+  Cache-Control: public, max-age=86400
+
+/favicon.ico
+  Cache-Control: public, max-age=86400
